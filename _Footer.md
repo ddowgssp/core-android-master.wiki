@@ -1,1 +1,1 @@
-system requirements and maintnace
+system requirements and maintenance
